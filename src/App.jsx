@@ -46,7 +46,7 @@ function App() {
     localStorage.setItem("pinnedCities", JSON.stringify(pinnedCities));
   }, [pinnedCities]);
 
-  const apiKey = "85eb9670862161483765aadf224cf892";
+  const apiKey = "Your API";
 
   const fetchWeather = async (city) => {
     setLoading(true);
